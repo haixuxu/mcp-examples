@@ -1,0 +1,10 @@
+{
+  "name": "mcp-example-npm",
+  "version": "0.0.0",
+  "description": "Tiny MCP example packaged as an npm module (stdin/stdout CLI + JS API)",
+  "main": "index.js",
+  "bin": {
+    "mcp-example-npm": "cli.js"
+  },
+  "license": "MIT"
+}
